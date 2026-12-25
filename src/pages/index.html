@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Hover Example</title>
+
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            margin-top: 100px;
+        }
+
+        .one {
+            border: 10px solid rgb(210, 235, 229);
+            width: 200px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        .one img {
+            width: 100px;
+            padding: 10px;
+            border: 2px dotted #25d7ad;
+            transition: 0.5s;
+        }
+
+        /* Parent hover */
+        .one:hover {
+            background-color: rgb(2, 199, 153);
+            color: white;
+        }
+
+        /* Image hover automatically */
+        .one:hover img {
+            background-color: white;
+            border-color: red;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="one">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/619/619153.png"
+                 alt="Apartment">
+
+            <h2>Apartment</h2>
+
+            <p>123 Properties</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
