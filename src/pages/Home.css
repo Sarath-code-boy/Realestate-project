@@ -100,10 +100,6 @@ body
     border-radius: 5px;
     padding: 10px;
 }
-.navbar
-  {
-    margin-top: -470px;
-  }
 /* ----------------------------------- */
 .give
 {
@@ -772,7 +768,10 @@ nav a
     border-radius: 50%;
     padding: 3px;
   }
-
+  .navbar
+  {
+    margin-top: -470px;
+  }
   .navbar-brand {
     font-size: 22px;
     margin-left: 8px;
@@ -781,7 +780,7 @@ nav a
   /* ---------- Intro Section ---------- */
   .intro {
     margin-left: 0;
-    margin-top: 25px;
+    margin-top: 355px;
     padding: 0 15px;
     text-align: center;
   }
@@ -833,6 +832,7 @@ nav a
   }
 
   /* ---------- Property Types & Grid ---------- */
+  
   .type {
     margin-top: 40px;
     padding: 0 15px;
